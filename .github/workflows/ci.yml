@@ -53,7 +53,7 @@ jobs:
         run: pytest backend/tests -q
 
       - name: gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITLEAKS_LICENSE: ""           # not required for OSS repos
 
